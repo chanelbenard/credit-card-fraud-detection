@@ -1,0 +1,5 @@
+Cross-Validation Results (5-Fold)
+Recall Scores: [0.74747475 0.78787879 0.80612245 0.79591837 0.79591837]
+Average Recall: 0.786662543805401
+Precision Scores: [0.94871795 1.         0.96341463 0.95121951 0.89655172]
+Average Precision: 0.9519807638394685

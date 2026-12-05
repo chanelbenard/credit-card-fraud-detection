@@ -1,0 +1,32 @@
+=== Logistic Regression (Baseline) Metrics ===
+Accuracy : 0.9991397773954567
+Precision: 0.8266666666666667
+Recall   : 0.6326530612244898
+F1 Score : 0.7167630057803468
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.83      0.63      0.72        98
+
+    accuracy                           1.00     56962
+   macro avg       0.91      0.82      0.86     56962
+weighted avg       1.00      1.00      1.00     56962
+
+
+=== XGBoost (Gradient Boosting) Metrics ===
+Accuracy : 0.9996137776061234
+Precision: 0.9523809523809523
+Recall   : 0.8163265306122449
+F1 Score : 0.8791208791208791
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.95      0.82      0.88        98
+
+    accuracy                           1.00     56962
+   macro avg       0.98      0.91      0.94     56962
+weighted avg       1.00      1.00      1.00     56962

@@ -1,0 +1,13 @@
+Model Evaluation Summary (Task 2 - B4)
+
+Baseline Logistic Regression:
+- Precision: 0.82
+- Recall: 0.66
+- F1 Score: 0.73
+
+XGBoost (Gradient Boosting):
+- Precision: 0.95
+- Recall: 0.82
+- F1 Score: 0.88
+
+Full metrics are recorded in reports/metrics.txt.

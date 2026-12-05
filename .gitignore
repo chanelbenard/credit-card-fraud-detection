@@ -1,0 +1,25 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local datasets
+data/*.csv
+
+# Testing files
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local configuration
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
